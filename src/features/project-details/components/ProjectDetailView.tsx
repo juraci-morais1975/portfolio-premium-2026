@@ -1,5 +1,6 @@
 import { ArrowLeft, ArrowRight, CheckCircle2, ExternalLink, GitBranch } from 'lucide-react'
 import { portfolioProjects } from '../../portfolio/data/portfolioProjects'
+import { projectCover } from '../../portfolio/components/PortfolioShowcase'
 import type { ProjectDetail } from '../types/ProjectDetail'
 import '../../../styles/project-details.css'
 import { CertificationSection } from '../../certifications/index'
@@ -64,7 +65,7 @@ export function ProjectDetailView({ project }: { project: ProjectDetail }) {
 
       <ProjectCommercialSection project={project} />
 
-      <section className="project-detail-section home-container"><div className="project-section-heading"><span>09 · RELACIONADOS</span><h2>Continue explorando</h2></div><div className="related-projects">{related.map((item) => item && <a className="glass-card" href={`/projetos/${item.id}`} key={item.id}><small>{item.category}</small><h3>{item.title}</h3><p>{item.summary}</p><span>Ver projeto <ArrowRight size={15} /></span></a>)}</div></section>
+      <section className="project-detail-section home-container"><div className="project-section-heading"><span>09 · RELACIONADOS</span><h2>Continue explorando</h2></div><div className="related-projects related-project-art-grid">{related.map((item) => item && <a className="related-project-art" href={`/projetos/${item.id}`} key={item.id} aria-label={`Abrir projeto ${item.title}`}><img src={projectCover(item.id)} alt={`Arte completa do projeto ${item.title}`} loading="lazy" decoding="async" /><span className="sr-only">{item.title}. {item.summary}</span></a>)}</div></section>
 
       <nav className="project-switcher home-container" aria-label="Navegação entre projetos"><a href={`/projetos/${previous.id}`}><ArrowLeft size={17} /><span><small>Projeto anterior</small><strong>{previous.title}</strong></span></a><a href={`/projetos/${next.id}`}><span><small>Próximo projeto</small><strong>{next.title}</strong></span><ArrowRight size={17} /></a></nav>
     </main>

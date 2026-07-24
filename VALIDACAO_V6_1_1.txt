@@ -1,0 +1,13 @@
+PORTFÓLIO PREMIUM 2026 — VALIDAÇÃO V6.1.1
+
+Correção: proporção e enquadramento das capas nos cards de projetos.
+
+- Imagens WebP confirmadas em 1600 x 900
+- Frame visual definido em 16:9
+- width e height controlados pelo CSS
+- object-fit: cover e object-position: center aplicados
+- Altura uniforme dos cards preservada
+- Grade desktop em duas colunas preservada
+- Responsividade mobile preservada
+- Código TypeScript não alterado
+- Rotas e funcionalidades não alteradas

@@ -59,3 +59,8 @@ public/
 ## Versão
 
 **6.1.0 — Revisão final e preparação para publicação**
+
+
+## Versão atual
+
+**7.0.0 — White Label Premium**

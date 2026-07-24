@@ -1,0 +1,13 @@
+PORTFÓLIO PREMIUM 2026 — VALIDAÇÃO V7.0.0
+
+[OK] Refatoração do showcase para artes completas
+[OK] Refatoração da listagem de Case Studies para artes completas
+[OK] Refatoração dos projetos relacionados para artes completas
+[OK] Proporção sem recorte com object-fit: contain
+[OK] Duas colunas no desktop e uma coluna em telas menores
+[OK] Busca e filtros preservados
+[OK] Rotas e páginas internas preservadas
+[OK] TypeScript validado sem erros
+
+Observação: a build Vite deve ser executada no Windows após npm install,
+pois os binários nativos do ambiente de validação não foram incluídos.
