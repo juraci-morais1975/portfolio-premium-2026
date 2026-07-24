@@ -1,0 +1,14 @@
+{
+  "name": "Portfólio Premium 2026 — Juraci Morais",
+  "short_name": "Portfólio JM",
+  "description": "Projetos, estudos de caso e soluções digitais desenvolvidas por Juraci Morais.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#070A14",
+  "theme_color": "#070A14",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

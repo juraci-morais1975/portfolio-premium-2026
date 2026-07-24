@@ -1,0 +1,81 @@
+import type { PortfolioProject } from '../types/PortfolioProject'
+
+export const portfolioProjects: PortfolioProject[] = [
+  {
+    id: 'white-label-premium', number: '01', title: 'White Label Premium', category: 'Sistemas',
+    summary: 'Plataforma white label completa com aplicativos multi-nicho, administração avançada, CRM, personalização e arquitetura modular.',
+    technologies: ['React', 'TypeScript', 'Firebase'], highlights: ['Painel administrativo', 'CRM e personalização', 'Arquitetura multi-nicho'],
+    status: 'Homologado', metric: 'Plataforma completa', year: 2026, client: 'AdryJu', type: 'Produto oficial', featured: true,
+    caseStudyUrl: '/cases/white-label-premium', icon: 'briefcase', accent: 'indigo',
+  },
+  {
+    id: 'white-label-economy', number: '02', title: 'White Label Economy', category: 'Aplicativos',
+    summary: 'Ecossistema comercial para apresentar, personalizar e operar aplicativos de delivery com identidade própria.',
+    technologies: ['React', 'TypeScript', 'Firebase'], highlights: ['Central de demonstrações', 'CRM comercial', 'Fluxo de pedidos'],
+    status: 'Homologado', metric: '4 demos oficiais', year: 2026, client: 'AdryJu', type: 'Produto oficial', featured: true,
+    projectUrl: '/projetos/white-label-economy', icon: 'layers', accent: 'blue',
+  },
+  {
+    id: 'bot-comercial-ia', number: '03', title: 'Bot Comercial IA', category: 'Automação',
+    summary: 'Bot funcional de atendimento e automação comercial preparado para responder, organizar fluxos e apoiar vendas.',
+    technologies: ['Automação', 'WhatsApp', 'IA'], highlights: ['Atendimento automatizado', 'Fluxos comerciais', 'Produto modular'],
+    status: 'Operacional', metric: 'Solução funcional', year: 2026, client: 'AdryJu', type: 'Produto oficial', featured: true,
+    projectUrl: '/projetos/bot-comercial-ia', icon: 'bot', accent: 'violet',
+  },
+  {
+    id: 'adriju-utilidades', number: '04', title: 'AdriJu Utilidades', category: 'E-commerce',
+    summary: 'Loja digital estruturada para catálogo profissional, experiência de compra fluida e integração com WooCommerce.',
+    technologies: ['React', 'WooCommerce', 'UX/UI'], highlights: ['Catálogo profissional', 'Layout responsivo', 'Integração preparada'],
+    status: 'Em evolução', metric: '8 produtos oficiais', year: 2026, client: 'AdriJu Utilidades', type: 'Projeto comercial',
+    projectUrl: '/projetos/adriju-utilidades', icon: 'shopping', accent: 'pink',
+  },
+  {
+    id: 'zanchetta-marmitaria', number: '05', title: 'Zanchetta Marmitaria', category: 'Aplicativos',
+    summary: 'Aplicativo de delivery com cardápio, carrinho, checkout e jornada de compra construída para uma operação real.',
+    technologies: ['Delivery', 'WhatsApp', 'Responsivo'], highlights: ['Cardápio digital', 'Checkout inteligente', 'Pedidos via WhatsApp'],
+    status: 'Operacional', metric: 'Fluxo ponta a ponta', year: 2026, client: 'Zanchetta Marmitaria', type: 'Projeto comercial',
+    projectUrl: '/projetos/zanchetta-marmitaria', icon: 'mobile', accent: 'cyan',
+  },
+  {
+    id: 'portfolio-premium-2026', number: '06', title: 'Portfólio Premium 2026', category: 'Sites',
+    summary: 'Vitrine profissional com identidade premium, projetos dinâmicos, case studies e arquitetura preparada para evolução.',
+    technologies: ['React', 'TypeScript', 'Vite'], highlights: ['Design system', 'Case studies', 'Showcase dinâmico'],
+    status: 'Em evolução', metric: 'Arquitetura escalável', year: 2026, client: 'Projeto autoral', type: 'Projeto autoral',
+    projectUrl: '/projetos/portfolio-premium-2026', icon: 'layout', accent: 'indigo',
+  },
+  {
+    id: 'brand-book-premium', number: '07', title: 'Brand Book Premium', category: 'Branding',
+    summary: 'Sistema de identidade visual e documentação de marca construído para garantir consistência em todos os pontos de contato.',
+    technologies: ['Branding', 'UX/UI', 'Design System'], highlights: ['Diretrizes visuais', 'Componentes oficiais', 'Aplicações da marca'],
+    status: 'Em evolução', metric: 'Identidade documentada', year: 2026, client: 'Projeto autoral', type: 'Projeto autoral',
+    projectUrl: '/brand-book', icon: 'palette', accent: 'pink',
+  },
+  {
+    id: 'sistema-comercial-delivery', number: '08', title: 'Sistema Comercial Delivery', category: 'Sistemas',
+    summary: 'Estrutura comercial para captação, acompanhamento e conversão de oportunidades no segmento de delivery.',
+    technologies: ['React', 'Firestore', 'CRM'], highlights: ['Pipeline comercial', 'Follow-up', 'Indicadores operacionais'],
+    status: 'Homologado', metric: 'Gestão centralizada', year: 2026, client: 'AdryJu', type: 'Produto oficial',
+    projectUrl: '/projetos/sistema-comercial-delivery', icon: 'database', accent: 'blue',
+  },
+  {
+    id: 'landing-pages-premium', number: '09', title: 'Landing Pages Premium', category: 'Landing Pages',
+    summary: 'Páginas de alta percepção de valor, responsivas e orientadas à apresentação comercial e conversão.',
+    technologies: ['React', 'CSS', 'SEO'], highlights: ['Hierarquia visual', 'Responsividade', 'Conversão'],
+    status: 'Homologado', metric: 'Padrão reutilizável', year: 2026, client: 'Projetos diversos', type: 'Projeto comercial',
+    projectUrl: '/projetos/landing-pages-premium', icon: 'rocket', accent: 'amber',
+  },
+  {
+    id: 'mobilidade-urbana-mvp', number: '11', title: 'Mobilidade Urbana MVP', category: 'Aplicativos',
+    summary: 'Aplicativo de mobilidade urbana inspirado em plataformas como Uber e 99, desenvolvido como MVP funcional para demonstrar corridas, rotas e operação entre passageiro e motorista.',
+    technologies: ['React', 'TypeScript', 'Google Maps'], highlights: ['Solicitação de corrida', 'Acompanhamento do motorista', 'Painel do motorista'],
+    status: 'Em preparação', metric: 'MVP ponta a ponta', year: 2026, client: 'Projeto autoral', type: 'Projeto autoral', featured: true,
+    projectUrl: '/projetos/mobilidade-urbana-mvp', icon: 'mobile', accent: 'cyan',
+  },
+  {
+    id: 'demos-oficiais', number: '10', title: 'Central de Demos Oficiais', category: 'Aplicativos',
+    summary: 'Ambiente centralizado para demonstração de aplicativos reais de pizzaria, hamburgueria, marmitaria e confeitaria.',
+    technologies: ['React', 'Delivery', 'UX/UI'], highlights: ['4 nichos oficiais', 'Apps funcionais', 'Painel de pedidos'],
+    status: 'Homologado', metric: '4 experiências reais', year: 2026, client: 'AdryJu', type: 'Produto oficial',
+    projectUrl: '/projetos/demos-oficiais', icon: 'briefcase', accent: 'violet',
+  },
+]

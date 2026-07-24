@@ -1,0 +1,26 @@
+PORTFÓLIO PREMIUM 2026 — V6.1.0
+
+Atualização consolidada das ETAPAS 5.2 e 5.3.
+
+RESULTADOS NO AMBIENTE DE PREPARAÇÃO:
+- TypeScript: aprovado sem erros
+- ESLint: aprovado sem erros
+- Estrutura de publicação: validada
+- Integridade do ZIP: validada
+
+BUILD VITE:
+O node_modules original era proveniente do Windows e não continha o binding nativo Linux necessário ao ambiente de preparação. Para evitar dependências incompatíveis, node_modules e dist foram removidos do pacote final.
+
+VALIDAÇÃO NO WINDOWS:
+1. npm install
+2. npm run typecheck
+3. npm run lint
+4. npm run build
+5. npm run dev
+
+PUBLICAÇÃO:
+- GitHub Actions configurado
+- Netlify configurado
+- SPA redirects configurados
+- SEO e compartilhamento configurados
+- sitemap.xml e robots.txt presentes

@@ -1,0 +1,59 @@
+/* =====================================================
+   PORTFÓLIO PREMIUM 2026 — ETAPA 3.4
+   Integração oficial dos Case Studies
+   Arquivo isolado para preservar o home.css homologado.
+   ===================================================== */
+
+.project-case-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 0 13px;
+  border: 1px solid rgba(118, 148, 255, 0.25);
+  border-radius: 11px;
+  color: #e9eeff;
+  background: linear-gradient(
+    135deg,
+    rgba(45, 83, 222, 0.18),
+    rgba(119, 62, 237, 0.15)
+  );
+  font-size: 0.7rem;
+  font-weight: 800;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    background 180ms ease;
+}
+
+a.project-case-link:hover {
+  transform: translateY(-2px);
+  border-color: rgba(130, 158, 255, 0.5);
+  background: linear-gradient(
+    135deg,
+    rgba(45, 83, 222, 0.3),
+    rgba(119, 62, 237, 0.26)
+  );
+}
+
+.project-case-link--pending {
+  cursor: default;
+  color: #8792aa;
+  border-color: rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+@media (max-width: 540px) {
+  .project-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .project-case-link {
+    width: 100%;
+  }
+}

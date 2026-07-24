@@ -1,0 +1,9 @@
+PORTFÓLIO PREMIUM 2026 — VERSÃO 6.0.0
+
+- Etapas 5.1.3 a 5.1.7 consolidadas.
+- 60 imagens WebP finais/padronizadas integradas.
+- TypeScript validado sem erros.
+- Estrutura e caminhos de assets revisados.
+- Dist atualizado com os novos arquivos visuais.
+
+Observação: a execução completa do Vite deve ser feita no Windows com `npm install` e `npm run build`, pois os binários opcionais do Vite/esbuild são específicos do sistema operacional.

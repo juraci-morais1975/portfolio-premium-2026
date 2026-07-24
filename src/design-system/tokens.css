@@ -1,0 +1,56 @@
+:root {
+  /* Brand colors */
+  --color-midnight-950: #070a14;
+  --color-midnight-900: #0a0e1a;
+  --color-blue-500: #3b82f6;
+  --color-blue-300: #8fb4ff;
+  --color-violet-600: #7c3aed;
+  --color-violet-300: #c69bff;
+  --color-white-50: #f8fafc;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #aab7cb;
+  --color-success-500: #22c55e;
+  --color-warning-500: #f59e0b;
+  --color-danger-500: #ef4444;
+
+  /* Semantic colors */
+  --background-primary: var(--color-midnight-950);
+  --background-secondary: var(--color-midnight-900);
+  --surface-glass: rgba(255, 255, 255, 0.055);
+  --surface-glass-strong: rgba(255, 255, 255, 0.09);
+  --border-subtle: rgba(255, 255, 255, 0.12);
+  --text-primary: var(--color-white-50);
+  --text-secondary: var(--color-slate-400);
+  --action-primary: var(--color-blue-500);
+  --action-accent: var(--color-violet-600);
+
+  /* Typography */
+  --font-display: 'Sora', Arial, sans-serif;
+  --font-heading: 'Manrope', Arial, sans-serif;
+  --font-body: 'Inter', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Spacing */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-6: 3rem;
+  --space-8: 4rem;
+  --space-12: 6rem;
+
+  /* Radius */
+  --radius-sm: 0.75rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-pill: 999px;
+
+  /* Shadows and effects */
+  --shadow-soft: 0 12px 36px rgba(4, 10, 28, 0.24);
+  --shadow-premium: 0 24px 80px rgba(4, 10, 28, 0.38);
+  --shadow-focus: 0 0 0 4px rgba(59, 130, 246, 0.22);
+  --gradient-brand: linear-gradient(135deg, var(--color-blue-500), var(--color-violet-600));
+  --transition-fast: 160ms ease;
+  --transition-base: 240ms ease;
+  --container-max: 1280px;
+}
