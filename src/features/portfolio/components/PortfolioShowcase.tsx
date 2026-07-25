@@ -5,10 +5,13 @@ import type { PortfolioProject } from '../types/PortfolioProject'
 import '../../../styles/portfolio-showcase.css'
 
 const premiumVisualProjects = new Set([
+  'white-label-premium',
   'white-label-economy',
   'adriju-utilidades',
   'mobilidade-urbana-mvp',
   'portfolio-premium-2026',
+  'zanchetta-marmitaria',
+  'landing-pages-premium',
 ])
 
 export function projectCover(projectId: string) {
